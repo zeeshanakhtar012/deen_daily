@@ -1,0 +1,29 @@
+abstract class Routes {
+  static const SPLASH = '/splash';
+  static const ONBOARDING = '/onboarding';
+  static const LOGIN = '/login';
+  static const REGISTER = '/register';
+  static const FORGOT_PASSWORD = '/forgot-password';
+  static const HOME = '/home';
+  static const PRAYER = '/prayer';
+  static const QIBLA = '/qibla';
+  static const QURAN = '/quran';
+  static const QURAN_READER = '/quran/reader';
+  static const HIFZ = '/hifz';
+  static const HADITH = '/hadith';
+  static const DUAS = '/duas';
+  static const TASBEEH = '/tasbeeh';
+  static const LEARNING = '/learning';
+  static const AI_ASSISTANT = '/ai-assistant';
+  static const RAMADAN = '/ramadan';
+  static const HAJJ = '/hajj';
+  static const ZAKAT = '/zakat';
+  static const FAMILY = '/family';
+  static const COMMUNITY = '/community';
+  static const MOSQUE_FINDER = '/mosque-finder';
+  static const KIDS = '/kids';
+  static const CALENDAR = '/calendar';
+  static const GOALS = '/goals';
+  static const PROFILE = '/profile';
+  static const SETTINGS = '/settings';
+}

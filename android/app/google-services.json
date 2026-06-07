@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "610878177067",
+    "firebase_url": "https://backend-9f35c-default-rtdb.firebaseio.com",
+    "project_id": "backend-9f35c",
+    "storage_bucket": "backend-9f35c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610878177067:android:61c8905e5ab567d4120f6e",
+        "android_client_info": {
+          "package_name": "com.SoftMat.userApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkMz4RTw5epZ6TaMoXCkbTjjcSip59Q2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610878177067:android:519484a528d9a777120f6e",
+        "android_client_info": {
+          "package_name": "com.softmat.admindashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkMz4RTw5epZ6TaMoXCkbTjjcSip59Q2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610878177067:android:fe2eab1ab1fee66a120f6e",
+        "android_client_info": {
+          "package_name": "com.softmat.deen_daily"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkMz4RTw5epZ6TaMoXCkbTjjcSip59Q2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

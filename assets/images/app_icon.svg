@@ -1,0 +1,69 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    
+    <!-- Gold Gradient -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E070" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B8860B" />
+    </linearGradient>
+
+    <!-- Star Glow -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1024" height="1024" fill="url(#bg-grad)" />
+
+  <!-- Subtle Geometric Pattern -->
+  <g fill="none" stroke="#D4AF37" stroke-width="2" stroke-opacity="0.15" transform="translate(512, 512)">
+    <circle r="400" />
+    <circle r="250" />
+    <!-- 8 pointed star grid -->
+    <rect x="-200" y="-200" width="400" height="400" transform="rotate(0)" />
+    <rect x="-200" y="-200" width="400" height="400" transform="rotate(45)" />
+    <path d="M 0 -400 L 0 400 M -400 0 L 400 0" />
+    <path d="M -282.8 -282.8 L 282.8 282.8 M -282.8 282.8 L 282.8 -282.8" />
+  </g>
+
+  <!-- Central Icon: Mosque Crescent -->
+  <g transform="translate(512, 530)" filter="url(#glow)">
+    <!-- Crescent -->
+    <path d="M -70 -200 A 280 280 0 1 0 210 -10 A 230 230 0 1 1 -70 -200 Z" fill="url(#gold-grad)" />
+    
+    <!-- Main Dome -->
+    <path d="M -10 180 
+             L -10 -10 
+             C -10 -60, 30 -120, 60 -160
+             C 90 -120, 130 -60, 130 -10
+             L 130 180
+             Z" fill="url(#gold-grad)" />
+             
+    <!-- Small Minaret Left -->
+    <path d="M -100 180 
+             L -100 60
+             C -100 40, -85 20, -75 0
+             C -65 20, -50 40, -50 60
+             L -50 180
+             Z" fill="url(#gold-grad)" />
+  </g>
+
+  <!-- Small 8-Pointed Star -->
+  <g transform="translate(680, 260) scale(0.6)" fill="url(#gold-grad)" filter="url(#glow)">
+    <path d="M 0 -50 L 15 -15 L 50 0 L 15 15 L 0 50 L -15 15 L -50 0 L -15 -15 Z" />
+    <path d="M 0 -50 L 15 -15 L 50 0 L 15 15 L 0 50 L -15 15 L -50 0 L -15 -15 Z" transform="rotate(45)" />
+  </g>
+  
+  <g transform="translate(300, 350) scale(0.4)" fill="url(#gold-grad)" opacity="0.6">
+    <path d="M 0 -50 L 15 -15 L 50 0 L 15 15 L 0 50 L -15 15 L -50 0 L -15 -15 Z" />
+    <path d="M 0 -50 L 15 -15 L 50 0 L 15 15 L 0 50 L -15 15 L -50 0 L -15 -15 Z" transform="rotate(45)" />
+  </g>
+</svg>
